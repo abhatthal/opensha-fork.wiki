@@ -2,6 +2,8 @@ OpenSHA stores geospatial data in [GeoJSON](https://geojson.org/), which is spec
 
 _**Important note on depths/elevations:** OpenSHA stores depth data in km, positive down. For example, a value of `3.0` in the third column of a coordinate array indicates that the given point is 3 km below the local surface. This differs from the [GeoJSON specification](https://datatracker.ietf.org/doc/html/rfc7946), but is in-line with the [USGS Event Web Service](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson_detail.php) and general treatment of 3D location data in OpenSHA and other PSHA codes. You can load a file in code that uses a different depth standard with the `buildGson(DepthSerializationType)` method of [FeatureCollection](https://github.com/opensha/opensha/blob/master/src/main/java/org/opensha/commons/geo/json/FeatureCollection.java)._
 
+[Download a PDF of this documentation here](docs/geospatial_file_formats.pdf)
+
 ## Table of Contents
 
 * [Fault Data](#fault-data)
