@@ -1,4 +1,15 @@
+<style>
+  table {
+    font-size: 80%;
+  }
+  .small-table table {
+    font-size: 50%;
+  }
+</style>
+
 _**PREVIEW**: This is a preview of the new file format, pending formal release on [ScienceBase](https://www.sciencebase.gov/). Preview solutions for the 2023 National Seismic Hazard Model (NSHM23) are available upon request. UCERF3 files are still stored in the [Legacy Fault System Solution](Legacy-Fault-System-Solution) format, but branch averaged solutions in this format are available to download for testing: [FM 3.1](https://opensha.usc.edu/ftp/ucerf3_erf_modular/FM3_1_branch_averaged.zip), [FM 3.2](https://opensha.usc.edu/ftp/ucerf3_erf_modular/FM3_2_branch_averaged.zip), [FMs Combined](https://opensha.usc.edu/ftp/ucerf3_erf_modular/mean_ucerf3_sol.zip)._
+
+[Download a PDF of this documentation here](docs/fault_system_solution_format.pdf)
 
 The [UCERF3](https://wgcep.org/UCERF3) model introduced Fault System Rupture Sets and Solutions as data containers for earthquake rupture forecasts. A [Rupture Set](#fault-system-rupture-set) defines all of the on-fault supra-seismogenic ruptures in a fault system, and their properties (magnitude, rake, etc). A [Solution](#fault-system-solution) defines the annual rate of occurrence of each rupture, and may also supply information about gridded seismicity.
 
@@ -31,14 +42,14 @@ Fault System Rupture Sets define a set of fault sections and supra-seismogenic r
 
 Here is a summary of files likely to be in a rupture set zip file:
 
-| File Name | Required? | Format | Description |
-| --- | --- | --- | --- |
-| `ruptures/fault_sections.geojson` | **YES** | [GeoJSON](#fault-section-data) | Fault section geometries |
-| `ruptures/indices.csv` | **YES** | [CSV](#rupture-section-indices) | Lists of section indices that comprise each rupture |
-| `ruptures/properties.csv` | **YES** | [CSV](#rupture-properties) | Rupture properties (mag, rake, length, area) |
-| `ruptures/average_slips.csv` | _(no)_ | [CSV](#optional-module-average-slips) | Average slip information for each rupture |
-| `ruptures/tectonic_regimes.csv` | _(no)_ | [CSV](#optional-module-tectonic-regimes) | Tectonic regime information for each rupture |
-| `ruptures/modules.json` | _(no)_ | JSON | Manifest of Rupture Set modules, used by OpenSHA |
+| File Name                         | Required? | Format                                   | Description                                         |
+|-----------------------------------|-----------|------------------------------------------|-----------------------------------------------------|
+| `ruptures/fault_sections.geojson` | **YES**   | [GeoJSON](#fault-section-data)           | Fault section geometries                            |
+| `ruptures/indices.csv`            | **YES**   | [CSV](#rupture-section-indices)          | Lists of section indices that comprise each rupture |
+| `ruptures/properties.csv`         | **YES**   | [CSV](#rupture-properties)               | Rupture properties (mag, rake, length, area)        |
+| `ruptures/average_slips.csv`      | _(no)_    | [CSV](#optional-module-average-slips)    | Average slip information for each rupture           |
+| `ruptures/tectonic_regimes.csv`   | _(no)_    | [CSV](#optional-module-tectonic-regimes) | Tectonic regime information for each rupture        |
+| `ruptures/modules.json`           | _(no)_    | JSON                                     | Manifest of Rupture Set modules, used by OpenSHA    |
 
 ### Fault Section Data
 _[(return to top)](#table-of-contents)_
@@ -215,7 +226,6 @@ A solution must also contain a rupture set (in the `ruptures` top-level subdirec
 | File Name | Required? | Format | Description |
 | --- | --- | --- | --- |
 | `solution/rates.csv` | **YES** | [CSV](#rate-data) | Annual rates for each rupture |
-| `solution/grid_mech_weights.csv` | _(no)_ | [CSV](#gridded-seismicity-focal-mechanism-rates) | Focal mechanism weights for each gridded seismicity location |
 | `solution/grid_region.geojson` | _(no)_ | [GeoJSON](#gridded-seismicity-region) | Gridded seismicity region |
 | `solution/grid_source_locations.csv` | _(no)_ | [CSV](#gridded-seismicity-source-locations) | Locations and indexes of gridded seismicity sources |
 | `solution/grid_sources.csv` | _(no)_ | [CSV](#gridded-seismicity-sources) | Gridded seismicity ruptures |
@@ -227,21 +237,21 @@ _[(return to top)](#table-of-contents)_
 
 Solution annual rate data for each rupture is stored in a simple 2-column CSV file, `solution/rates.csv`. The first row of the CSV file shall contain column headings, but the content of the header is not checked and need not exactly match the example given below. Ruptures should then be listed in order, and the first rupture shall be index 0. An example is below:
 
-|Rupture Index|Annual Rate|
-|-------------|-----------|
-|0            |0.005320239194616782|
-|1            |0.005298660169966246|
-|2            |7.834210706407277E-4|
-|3            |1.8703779639406976E-7|
-|4            |0.0026397968587955787|
-|5            |1.4234970401212632E-8|
-|6            |5.675850061305903E-4|
-|7            |9.987701252958843E-9|
-|8            |3.866169289703722E-7|
-|9            |3.636288131991794E-7|
-|10           |4.219820930141324E-7|
-|...          |...                 |
-|27           |3.7916393801626976E-7|
+| Rupture Index | Annual Rate           |
+|---------------|-----------------------|
+| 0             | 0.005320239194616782  |
+| 1             | 0.005298660169966246  |
+| 2             | 7.834210706407277E-4  |
+| 3             | 1.8703779639406976E-7 |
+| 4             | 0.0026397968587955787 |
+| 5             | 1.4234970401212632E-8 |
+| 6             | 5.675850061305903E-4  |
+| 7             | 9.987701252958843E-9  |
+| 8             | 3.866169289703722E-7  |
+| 9             | 3.636288131991794E-7  |
+| 10            | 4.219820930141324E-7  |
+| ...           | ...                   |
+| 27            | 3.7916393801626976E-7 |
 
 ### Gridded Seismicity Data
 _[(return to top)](#table-of-contents)_
@@ -261,42 +271,42 @@ _[(return to top)](#table-of-contents)_
 The `solution/grid_source_locations.csv` CSV file lists the indexes and locations of each gridded seismicity source. The first row of the CSV file shall contain column headings, but the content of the header is not checked and need not exactly match the example given below. Grid nodes should then be listed in order, and the first node shall be index 0.
 
 | Grid Index | Latitude | Longitude |
-|-----------|----------|-----------|
-| 0         | 34       | -120      |
-| 1         | 34       | -119.75   |
-| 2         | 34       | -119.5    |
-| 3         | 34       | -119.25   |
-| 4         | 34       | -119      |
-| 5         | 34       | -118.75   |
-| 6         | 34       | -118.5    |
-| 7         | 34       | -118.25   |
-| 8         | 34       | -118      |
-| 9         | 34.25    | -120      |
-| 10        | 34.25    | -119.75   |
-| ...       | ...      | ...       |
-| 80        | 36       | -118      |
+|------------|----------|-----------|
+| 0          | 34       | -120      |
+| 1          | 34       | -119.75   |
+| 2          | 34       | -119.5    |
+| 3          | 34       | -119.25   |
+| 4          | 34       | -119      |
+| 5          | 34       | -118.75   |
+| 6          | 34       | -118.5    |
+| 7          | 34       | -118.25   |
+| 8          | 34       | -118      |
+| 9          | 34.25    | -120      |
+| 10         | 34.25    | -119.75   |
+| ...        | ...      | ...       |
+| 80         | 36       | -118      |
 
 #### Gridded Seismicity Sources
 _[(return to top)](#table-of-contents)_
 
 The `solution/grid_sources.csv` CSV file lists properties and rates of each gridded seismicity source. The first row of the CSV file shall contain column headings, but the content of the header is not checked and need not exactly match the example given below. The columns are:
 
-| _Column Name_              | _Description_ |
-|----------------------------|---------------|
-| Grid Index                 | Grid node index from the `grid_source_locations.csv` file |
-| Magnitude                  | Gridded rupture magnitude |
-| Annual Rate                | Gridded rupture annual rate of occurrence |
-| Rake                       | Gridded rupture rake angle (degrees) |
-| Dip                        | Gridded rupture dip angle (degrees) |
-| Strike                     | Gridded rupture strike angle (degrees), or blank for unknown |
-| Upper Depth (km)           | Upper depth of the rupture (kilometers) |
-| Lower Depth (km)           | Lower depth of the rupture (kilometers) |
-| Length (km)                | Length of the rupture (kilometers) |
-| Hypocentral Depth (km)     | Hypocentral depth of the rupture (kilometers). This will typically only be used if the strike angle is also supplied (or if random-strike ruptures are built in hazard calculations). If omitted (blank), the hypocentral depth is assumed to be halfway between the upper and lower depth. See schematic below. |
+| _Column Name_              | _Description_                                                                                                                                                                                                                                                                                                                             |
+|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Grid Index                 | Grid node index from the `grid_source_locations.csv` file                                                                                                                                                                                                                                                                                 |
+| Magnitude                  | Gridded rupture magnitude                                                                                                                                                                                                                                                                                                                 |
+| Annual Rate                | Gridded rupture annual rate of occurrence                                                                                                                                                                                                                                                                                                 |
+| Rake                       | Gridded rupture rake angle (degrees)                                                                                                                                                                                                                                                                                                      |
+| Dip                        | Gridded rupture dip angle (degrees)                                                                                                                                                                                                                                                                                                       |
+| Strike                     | Gridded rupture strike angle (degrees), or blank for unknown                                                                                                                                                                                                                                                                              |
+| Upper Depth (km)           | Upper depth of the rupture (kilometers)                                                                                                                                                                                                                                                                                                   |
+| Lower Depth (km)           | Lower depth of the rupture (kilometers)                                                                                                                                                                                                                                                                                                   |
+| Length (km)                | Length of the rupture (kilometers)                                                                                                                                                                                                                                                                                                        |
+| Hypocentral Depth (km)     | Hypocentral depth of the rupture (kilometers). This will typically only be used if the strike angle is also supplied (or if random-strike ruptures are built in hazard calculations). If omitted (blank), the hypocentral depth is assumed to be halfway between the upper and lower depth. See schematic below.                          |
 | Hypocentral DAS (km)       | Hypocentral distance along strike (DAS) of the rupture (kilometers). This will typically only be used if the strike angle is also supplied (or if random-strike ruptures are built in hazard calculations). If omitted (blank), the hypocentral DAS is assumed to be halfway along the rupture (half of the length). See schematic below. |
-| Tectonic Regime            | Tectonic regime for this rupture; one of the OpenSHA enum constants [listed here](Glossary#tectonic-regime) |
-| Associated Section Index 1 | Optional: section index from the rupture set for which this gridded rupture is associated. The fraction of that association is given in the following column, and additional sections will be listed as additional column pairs. |
-| Fraction Associated 1      | Optional: fractional association of the fault section index supplied in the previous column |
+| Tectonic Regime            | Tectonic regime for this rupture; one of the OpenSHA enum constants [listed here](Glossary#tectonic-regime)                                                                                                                                                                                                                               |
+| Associated Section Index 1 | Optional: section index from the rupture set for which this gridded rupture is associated. The fraction of that association is given in the following column, and additional sections will be listed as additional column pairs.                                                                                                          |
+| Fraction Associated 1      | Optional: fractional association of the fault section index supplied in the previous column                                                                                                                                                                                                                                               |
 
 Below is a schematic diagram showing each column visually for the case where a rupture strike has been assigned. If the strike is not assigned, various point-source approximations exist to approximate finite fault effects and average source-to-site distances. If a true point source is desired, set the length to 0, the upper and lower depths to the same value, and leave the strike field blank.
 
@@ -308,20 +318,20 @@ Here is an example, showing both associated and unassociated ruptures:
 |------------|-----------|-------------|------|-----|--------|------------------|------------------|-------------|------------------------|----------------------|-----------------|----------------------------|-----------------------|----------------------------|-----------------------|---|----------|---|----------|
 | 0          | 5.05      | 0.00514342  | 0    | 90  |        | 5                | 6.23             | 1.84        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
 | 0          | 5.05      | 0.00257171  | 90   | 50  |        | 5                | 5.94             | 1.84        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
-| 0          | 5.05      | 0.00257171  | −90  | 50  |        | 5                | 5.94             | 1.84        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
+| 0          | 5.05      | 0.00257171  | -90  | 50  |        | 5                | 5.94             | 1.84        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
 | 0          | 5.15      | 0.00408556  | 0    | 90  |        | 5                | 6.44             | 2.16        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
 | 0          | 5.15      | 0.00204278  | 90   | 50  |        | 5                | 6.1              | 2.16        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
-| 0          | 5.15      | 0.00204278  | −90  | 50  |        | 5                | 6.1              | 2.16        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
+| 0          | 5.15      | 0.00204278  | -90  | 50  |        | 5                | 6.1              | 2.16        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
 | 0          | 5.25      | 0.00324528  | 0    | 90  |        | 5                | 6.68             | 2.53        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
 | 0          | 5.25      | 0.00162264  | 90   | 50  |        | 5                | 6.29             | 2.53        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
-| 0          | 5.25      | 0.00162264  | −90  | 50  |        | 5                | 6.29             | 2.53        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
+| 0          | 5.25      | 0.00162264  | -90  | 50  |        | 5                | 6.29             | 2.53        |                        |                      | ACTIVE_SHALLOW  |                            |                       |                            |                       |   |          |   |          |
 | ...        | ...       | ...         | ...  | ... | ...    | ...              | ...              | ...         | ...                    | ...                  | ...             |                            |                       |                            |                       |   |          |   |          |
 | 35         | 5.05      | 0.0240135   | 0    | 90  |        | 5                | 6.23             | 1.84        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
 | 35         | 5.05      | 0.0120067   | 90   | 50  |        | 5                | 5.94             | 1.84        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
-| 35         | 5.05      | 0.0120067   | −90  | 50  |        | 5                | 5.94             | 1.84        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
+| 35         | 5.05      | 0.0120067   | -90  | 50  |        | 5                | 5.94             | 1.84        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
 | 35         | 5.15      | 0.0190746   | 0    | 90  |        | 5                | 6.44             | 2.16        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
 | 35         | 5.15      | 0.00953728  | 90   | 50  |        | 5                | 6.1              | 2.16        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
-| 35         | 5.15      | 0.00953728  | −90  | 50  |        | 5                | 6.1              | 2.16        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
+| 35         | 5.15      | 0.00953728  | -90  | 50  |        | 5                | 6.1              | 2.16        |                        |                      | ACTIVE_SHALLOW  | 3                          | 0.224517              | 4                          | 0.224517              | 5 | 0.224517 | 6 | 0.112259 |
 | ...        | ...       | ...         | ...  | ... | ...    | ...              | ...              | ...         | ...                    | ...                  | ...             |                            |                       |                            |                       |   |          |   |          |
 
 #### Legacy (MFD-Based) Gridded Seismicity Data files
@@ -347,7 +357,7 @@ Each gridded seismicity node can have ruptures of various focal mechanisms: stri
 |8         |34.0              |-118.0   |0.5                 |0.25            |0.25           |
 |9         |34.25             |-120.0   |0.5                 |0.25            |0.25           |
 |10        |34.25             |-119.75  |0.5                 |0.25            |0.25           |
-|...|...|...|...|...|...|
+|...       |...               |...      |...                 |...             |...            |
 |80        |36.0              |-118.0   |0.5                 |0.25            |0.25           |
 
 ##### Legacy Gridded Seismicity MFDs
@@ -415,11 +425,11 @@ Unlike a regular Fault System Solution, Solution Logic Trees contain information
 
 All relevant files are stored in the 'solution_logic_tree' directory. Solution and rupture set files will be stored in branch-specific subdirectories and follow the same formats described previously. Unzipping these files are generally not recommended because their contents can be very large when inflated; instead, consider writing code using a library that can read data from within the zip file directly (or use OpenSHA). Information on the logic tree branches available and their file mapping structure are available in the following files:
 
-| File Name | Required? | Format | Description |
-| --- | --- | --- | --- |
-| `solution_logic_tree/logic_tree.json` | **YES** | JSON | Logic Tree JSON file listing all logic tree branches, weights, and details of the branch levels. Most users will probably want to read the [simpler mappings file](#logic-tree-mappings) instead. |
-| `solution_logic_tree/logic_tree_mappings.json` | _(no)_ | [JSON](#logic-tree-mappings) | File name mappings and weights for each logic tree branch. This file is not used by OpenSHA, but is written to help external users quickly identify the location of each solution or rupture set file for individual logic tree branches. |
-| `solution_logic_tree/solution_processor.json` | _(no)_ | JSON | The Solution Logic Tree file format does not support all optional modules that can be attached to a solution or rupture set. Instead, a solution processor class in OpenSHA can be used to provide additional modules as a function of logic tree branch. This file, if present, gives the class name in OpenSHA of that processor. |
+| File Name                                      | Required? | Format                       | Description                                                                                                                                                                                                                                                                                                                         |
+|------------------------------------------------|-----------|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `solution_logic_tree/logic_tree.json`          | **YES**   | JSON                         | Logic Tree JSON file listing all logic tree branches, weights, and details of the branch levels. Most users will probably want to read the [simpler mappings file](#logic-tree-mappings) instead.                                                                                                                                   |
+| `solution_logic_tree/logic_tree_mappings.json` | _(no)_    | [JSON](#logic-tree-mappings) | File name mappings and weights for each logic tree branch. This file is not used by OpenSHA, but is written to help external users quickly identify the location of each solution or rupture set file for individual logic tree branches.                                                                                           |
+| `solution_logic_tree/solution_processor.json`  | _(no)_    | JSON                         | The Solution Logic Tree file format does not support all optional modules that can be attached to a solution or rupture set. Instead, a solution processor class in OpenSHA can be used to provide additional modules as a function of logic tree branch. This file, if present, gives the class name in OpenSHA of that processor. |
 
 ### Logic Tree Mappings
 _[(return to top)](#table-of-contents)_
