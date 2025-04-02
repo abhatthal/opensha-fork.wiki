@@ -45,18 +45,24 @@ The window you now see represents the screenshot shown in Figure 1.
 |:--:| 
 | *Figure 1: Plots with all scaling relationships for the UCERF3 Epistemic List ERF* |
 
-### Figure 3
+### National Seismic Hazard Model 2023 - Western US Branch Averaged ERF
 (assumes completion of steps 1-11 above)
 
 12. Put the present plot aside by clicking "Peel Off" at the bottom of the application (or click "Clear Plot").
 13. In the main application, make it so we'll only plot the mean curves by doing the following: in the "Control Panels" list at the bottom of the application, choose "Epistemic List Control" (you might need to scroll down to see it). Deselect "Plot all curves", and choose "No Fractiles". Only the "Plot Average" option should remain selected.
-14. Re-compute the average shown in Figure 2 (for Campbell and Bazorgnia (2003) by again clicking "Compute" at the bottom of the application.
-15. Now redo this calculation using a different IMR (attenuation relationship) by doing the following: click the "IMR, IMT & Site" tab at the top of the application (if you haven't already done this), under the "Set IMR" window choose "Boore et al. (1997)" from the list at the top, set the IMT to "PGA in the "Set IMT" window below, and click "Compute" at the bottom. Note that the site-type parameter under the lat and lon was already set in step (4) above.
-16. Repeat step (15) for the "Abrahamson and Silva (1997)" and "Sadigh et al. (1997)" attenuation relationships in that order (and be sure to set the IMT to PGA each time).
-17. After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 3. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application.
+14. Return to the "IMR, IMT & Site" tab. Set IMT to "PGA" in the "Set IMT" window and set the IMR to "USGS NSHM23 Active Crustal" under "Set IMR".
+15. Go to the "ERF & Time Span" tab and set the ERF to "NSHM23-WUS (crustal only, excl. Cascadia) Branch Avg ERF".
+16. Compute the average by again clicking "Compute" at the bottom of the application.
+17. Now redo this calculation using a different IMR (attenuation relationship) by doing the following: click the "IMR, IMT & Site" tab at the top of the application (if you haven't already done this), under the "Set IMR" window choose "USGS PRVI25 Active Crustal" from the list at the top, set the IMT to "PGA" in the "Set IMT" window below, and click "Compute" at the bottom.
+18. Repeat step (15) for the "USGS Combined (2004)" and "Sadigh et al (1997)" attenuation relationships in that order (and be sure to set the IMT to PGA each time).
+19. After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 2. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application.
+
+| ![Figure 2](resources/Figure_2.png) | 
+|:--:| 
+| *Figure 2: NSHM23-WUS ERF plotted with different IMRs* |
 
 ### Figure 4
-(assumes completion of steps 1-17 above)
+(assumes completion of steps 1-19 above)
 
 18. Click either "Peel Off" or "Clear Plot" at the bottom of the application.
 19. In the main application, re-select the Campbell & Bozorgnia (2003) IMR (attenuation relationship), set the IMT to PGA, and click "Compute" at the bottom of the application. This re-plots the mean curve shown in Figure 2.
