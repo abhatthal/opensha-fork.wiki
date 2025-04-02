@@ -43,7 +43,7 @@ The window you now see represents the screenshot shown in Figure 1.
 
 | ![Figure 1](resources/Figure_1.png) | 
 |:--:| 
-| *Figure 1* |
+| *Figure 1: Plots with all scaling relationships for the UCERF3 Epistemic List ERF* |
 
 ### Figure 3
 (assumes completion of steps 1-11 above)
