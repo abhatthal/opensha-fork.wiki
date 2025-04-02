@@ -39,9 +39,11 @@ Note that there is an active bug that may result in unlabelled datasets for frac
 
 11. Click "Done". Change the axis limits by clicking "Set Axis" at the bottom of the application; then choose "Custom Scale" from the top of the popup window and set "Min X" = 1.0E-2, "Max X" = 1.0, and "Min Y" = 0.1. Click "OK" to apply the changes and close the window.
 
-The window you now see represents the screenshot shown.
+The window you now see represents the screenshot shown in Figure 1.
 
-![Figure 1](resources/Figure_1.png)
+| ![Figure 1](resources/Figure_1.png) | 
+|:--:| 
+| *Figure 1* |
 
 ### Figure 3
 (assumes completion of steps 1-11 above)
