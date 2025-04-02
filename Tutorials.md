@@ -1,41 +1,47 @@
 ## Hazard Curve Calculator
 
-This tutorial demonstrates how to replicate the hazard curve figures presented in:
-
-```
-Field, E. H, N. Gupta, V. Gupta, M. Blanpied, P. Maechling, and T. H. Jordan (2005), Hazard calculations for the WGCEP-2002 earthquake forecast using OpenSHA and distributed object technologies, Seismological Research Letters, 76, p. 161-167, DOI: 10.1785/gssrl.76.2.161.
-```
+This tutorial demonstrates how to replicate the hazard curve figures presented.
 
 Start by downloading and launching the [Hazard Curve Calculator application](Applications) and follow the instructions below to reproduce various figures.
 
-### Figure 2
+### UCERF3 Epistemic List ERF
 
-1. Choose the IMR (or attenuation relationship) by choosing Campbell and Bozorgnia (2003) from the first list in the "Set IMR" window.
+1. Choose the IMR (or attenuation relationship) by choosing Campbell and Bozorgnia (2014) from the first list in the "Set IMR" window.
 2. Set the IMT (intensity-measure type) by choosing "PGA" from the first list in the "Set IMT" window.
 3. Set the latitude and longitude in the "Set Site Params" window to be 37.8 and -122.417, respectively. This is a site near downtown San Francisco that happens to be a class "B" site according to the site-conditions map of Wills et al. (2000). An alternative way to set this latitude and longitude is to select "Sites of Interest" from the "Control Panels" list at the bottom of the application, and then choose "San Francisco Class B" from the window that pops up.
-4. We now want to set the "Campbell-2003 Site Type" parameter below the latitude and longitude. We can set this to any of the options listed. However, we'll set this to a value consistent with the Wills et al. (2000) classification map by doing the following: from the "Control Panels" list at the bottom of the application, choose "Set Site Params from Web Services". In the window that pops up, first select "All IMRs" in the drop down box at the bottom, then click "Set IMR Params". Doing this requests the Wills et al. (2000) classification for our location from a Web Service, and the value that is returned ("B") is translated into the appropriate value for the "Campbell-2003 Site Type" (the parameter should now have been automatically set to "Firm Rock").
-5. Choose an ERF (Earthquake Rupture Forecast) by doing the following: click the "ERF & Time Span" tab at the top of the application, and under the "Eqk Rup Forecast" list at the top of the sub-window, choose "WG02 Fortran Wrapped ERF List" (you might need to scroll down to see this option).
+4. Choose an ERF (Earthquake Rupture Forecast) by doing the following: click the "ERF & Time Span" tab at the top of the application, and under the "Eqk Rup Forecast" list at the top of the sub-window, choose "UCERF3 Epistemic List ERF" (you might need to scroll down to see this option).
 6. In the "Epistemic List Control" that automatically pops up, click the box next to "Plot Average" (the box next to "Plot all curves" should already be selected). Also choose "Plot Fractiles" from the list below, and click "Update Fractile List" at the bottom of the popup window. The window will automatically close when done.
-7. In the main application, set the various ERF's adjustable parameters (listed below the chosen ERF) as follows:
-Rupture Offset = 10.0
-
-* Fault Discretization = 2.0
-* Delta Mag = 0.2
+7. In the main application, set the various ERF's parameters (listed below the chosen ERF) as follows:
 * Backgound Seismicity = "Exclude"
-* GR Tail Seismicity = "Include"
-* Num Realizations = 100
+* Probability Model = "Poisson"
+* Deformation Model = "Geologic"
+* Scaling Relationship = "(all)"
+* Slip Along Rupture (Dsr) = "Uniform"
+* Inversion Model = "Characteristic (Constrained)"
+* Total Mag 5 Rate = "RATE_6p5"
+* MMax Off Fault = "MAG_7p3"
+* Moment Rate Fixes = "NONE"
+* Spatial Seismicity PDF = "UCERF3"
 
-8. Initiate the computation by clicking "Compute" at the bottom of the application. It will take several minutes to generate all the curves for the 100 realizations. The progress bar should keep you posted.
+All other parameters should be left at their default.
+
+8. Initiate the computation by clicking "Compute" at the bottom of the application.
 9. Convert to a log-log plot by clicking both the "X" and "Y" check-boxes next to "Log scale" at the bottom of the application.
 10. Change the color scheme by clicking "Plot Prefs" at the bottom of the application and in the popup window set the following for each Dataset:
 
-* DATASET #1 Curves: Color as Gray and Size as 2
+* DATASET #1 Curves: Color as Green and Size as 2
 * DATASET #1 Fractiles: Color as Blue and Size as 2
 * DATASET #1 Mean: Color as Red and Size as 2
 
-11. Click "Done". Change the axis limits by clicking "Set Axis" at the bottom of the application; then choose "Custom Scale" from the top of the popup window and set "Min X" = 1.0E-2, "Max X" = 3.0, and "Min Y" = 1.0E-6. Click "OK" to apply the changes and close the window.
+Note that there is an active bug that may result in unlabelled datasets for fractiles and curves. If this occurs for you, try swapping color assignments to replicate the plot below.
 
-The window you now see represents the screenshot shown in Figure 2.
+**TODO: Add GitHub bug here**
+
+11. Click "Done". Change the axis limits by clicking "Set Axis" at the bottom of the application; then choose "Custom Scale" from the top of the popup window and set "Min X" = 1.0E-2, "Max X" = 1.0, and "Min Y" = 0.1. Click "OK" to apply the changes and close the window.
+
+The window you now see represents the screenshot shown.
+
+[Figure 1](resources/Figure_1.png)
 
 ### Figure 3
 (assumes completion of steps 1-11 above)
