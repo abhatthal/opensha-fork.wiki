@@ -1,40 +1,8 @@
-<head>
-  <style>
-    /**
-     * https://scouthtml.com/how-to-code-a-download-button-in-html/
-     * https://www.w3schools.com/css/css3_shadows_box.asp
-     * https://stackoverflow.com/a/46452396
-     */
-    
-    a.download-button {
-      padding: 10px 20px;
-      background-color: #4CAF50;
-      color: white;
-      border: none;
-      text-decoration: none;
-      cursor: pointer;
-      border-radius: 5px;
-      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-    }
-    
-    a.download-button:hover {
-      text-decoration: none;
-      background-color: #419545;
-    }
-    
-    a:hover { text-shadow: -0.06ex 0 0 currentColor, 0.06ex 0 0 currentColor; }
-    
-    @supports (-webkit-text-stroke-width: 0.04ex) { /* 2017+, mobile 2022+ */
-      a:hover { text-shadow: -0.03ex 0 0 currentColor, 0.03ex 0 0 currentColor;
-               -webkit-text-stroke-width: 0.04ex; }
-    }
-    </style>
-</head>
 # OpenSHA is an open-source, Java-based platform for conducting Seismic Hazard Analysis (SHA)
 
 As an object-oriented framework, OpenSHA can accomodate arbitrarily complex (e.g., physics based) earthquake rupture forecasts (ERFs), ground-motion models, and engineering-response models, which narrows the gap between cutting-edge geophysics and state-of-the-art hazard and risk evaluations.
 
-<a class="download-button" href="https://www.google.com">Download</a>
+<a style="display: inline-block; padding: 6px 12px; background: #0366d6; color: #fff; border-radius: 3px; text-decoration: none;" href="#">Download</a>
 
 ## Getting Started
 
