@@ -41,7 +41,7 @@ Note that there is an active bug that may result in unlabelled datasets for frac
 
 The window you now see represents the screenshot shown.
 
-[Figure 1](resources/Figure_1.png)
+![Figure 1](resources/Figure_1.png)
 
 ### Figure 3
 (assumes completion of steps 1-11 above)
