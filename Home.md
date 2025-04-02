@@ -2,7 +2,7 @@
 
 As an object-oriented framework, OpenSHA can accomodate arbitrarily complex (e.g., physics based) earthquake rupture forecasts (ERFs), ground-motion models, and engineering-response models, which narrows the gap between cutting-edge geophysics and state-of-the-art hazard and risk evaluations.
 
-<a style="display: inline-block; padding: 6px 12px; background: #0366d6; color: #fff; border-radius: 3px; text-decoration: none;" href="#">Download</a>
+[![Download](resources/download_button.png)](https://github.com/opensha/opensha/releases)
 
 ## Getting Started
 
