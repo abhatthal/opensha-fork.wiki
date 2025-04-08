@@ -140,6 +140,7 @@ The referenced figure is shown below, locally denoted as "Figure 4" as not to co
 
 1. Under the "Intensity-Measure Relationship" tab, choose "PGA" from the "IMT" menu, and then choose "Abrahamson & Silva (1997)" from the "IMR" menu.
 2. Under the "Region and Site Params" tab, set the following as:
+   ```
     1. "Min Longitude" = -119
     2. "Max Longitude" = -117
     3. "Min Latitude" = 33.5
@@ -147,11 +148,14 @@ The referenced figure is shown below, locally denoted as "Figure 4" as not to co
     5. "Grid Spacing" = 0.016667
     6. "Set Site Params" = "Use site data providers"
     7. "Default AS Site Type" = "Deep-Soil"
+   ```
 3. Under the "Earthquake Rupture" tab set the following:
+   ```
     1. "Select Method of Getting Eqk Rupture" = "Custom Eqk Rupture"
     2. "Rupture Type" = "Finite source rupture"
     3. "Magnitude" = 7.2
     4. "Rake (degrees)" = 90
+    ```
 
 Now click "Set Fault Surface" & set the following
 
