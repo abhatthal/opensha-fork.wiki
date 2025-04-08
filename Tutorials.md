@@ -6,39 +6,43 @@ Start by downloading and launching the [Hazard Curve Calculator application](App
 
 ### UCERF3 Epistemic List ERF
 
-1. Choose the IMR (or attenuation relationship) by choosing Campbell and Bozorgnia (2014) from the first list in the "Set IMR" window.
-2. Set the IMT (intensity-measure type) by choosing "PGA" from the first list in the "Set IMT" window.
-3. Set the latitude and longitude in the "Set Site Params" window to be 37.8 and -122.417, respectively. This is a site near downtown San Francisco that happens to be a class "B" site according to the site-conditions map of Wills et al. (2000). An alternative way to set this latitude and longitude is to select "Sites of Interest" from the "Control Panels" list at the bottom of the application, and then choose "San Francisco Class B" from the window that pops up.
-4. Choose an ERF (Earthquake Rupture Forecast) by doing the following: click the "ERF & Time Span" tab at the top of the application, and under the "Eqk Rup Forecast" list at the top of the sub-window, choose "UCERF3 Epistemic List ERF" (you might need to scroll down to see this option).
-6. In the "Epistemic List Control" that automatically pops up, click the box next to "Plot Average" (the box next to "Plot all curves" should already be selected). Also choose "Plot Fractiles" from the list below, and click "Update Fractile List" at the bottom of the popup window. The window will automatically close when done.
-7. In the main application, set the various ERF's parameters (listed below the chosen ERF) as follows:
-* Backgound Seismicity = "Exclude"
-* Probability Model = "Poisson"
-* Deformation Model = "Geologic"
-* Scaling Relationship = "(all)"
-* Slip Along Rupture (Dsr) = "Uniform"
-* Inversion Model = "Characteristic (Constrained)"
-* Total Mag 5 Rate = "RATE_6p5"
-* MMax Off Fault = "MAG_7p3"
-* Moment Rate Fixes = "NONE"
-* Spatial Seismicity PDF = "UCERF3"
-
+<ol>
+<li>Choose the IMR (or attenuation relationship) by choosing Campbell and Bozorgnia (2014) from the first list in the "Set IMR" window.</li>
+<li>Set the IMT (intensity-measure type) by choosing "PGA" from the first list in the "Set IMT" window.</li>
+<li>Set the latitude and longitude in the "Set Site Params" window to be 37.8 and -122.417, respectively. This is a site near downtown San Francisco that happens to be a class "B" site according to the site-conditions map of Wills et al. (2000). An alternative way to set this latitude and longitude is to select "Sites of Interest" from the "Control Panels" list at the bottom of the application, and then choose "San Francisco Class B" from the window that pops up.</li>
+<li>Choose an ERF (Earthquake Rupture Forecast) by doing the following: click the "ERF & Time Span" tab at the top of the application, and under the "Eqk Rup Forecast" list at the top of the sub-window, choose "UCERF3 Epistemic List ERF" (you might need to scroll down to see this option).</li>
+<li>In the "Epistemic List Control" that automatically pops up, click the box next to "Plot Average" (the box next to "Plot all curves" should already be selected). Also choose "Plot Fractiles" from the list below, and click "Update Fractile List" at the bottom of the popup window. The window will automatically close when done.</li>
+<li>In the main application, set the various ERF's parameters (listed below the chosen ERF) as follows:
+  <ul>
+  <li>Backgound Seismicity = "Exclude"</li>
+  <li>Probability Model = "Poisson"</li>
+  <li>Deformation Model = "Geologic"</li>
+  <li>Scaling Relationship = "(all)"</li>
+  <li>Slip Along Rupture (Dsr) = "Uniform"</li>
+  <li>Inversion Model = "Characteristic (Constrained)"</li>
+  <li>Total Mag 5 Rate = "RATE_6p5"</li>
+  <li>MMax Off Fault = "MAG_7p3"</li>
+  <li>Moment Rate Fixes = "NONE"</li>
+  <li>Spatial Seismicity PDF = "UCERF3"</li>
+  </ul>
 All other parameters should be left at their default.
+</li>
 
-8. Initiate the computation by clicking "Compute" at the bottom of the application.
-9. Convert to a log-log plot by clicking both the "X" and "Y" check-boxes next to "Log scale" at the bottom of the application.
-10. Change the color scheme by clicking "Plot Prefs" at the bottom of the application and in the popup window set the following for each Dataset:
-
-* DATASET #1 Curves: Color as Green and Size as 2
-* DATASET #1 Fractiles: Color as Blue and Size as 2
-* DATASET #1 Mean: Color as Red and Size as 2
-
+<li>Initiate the computation by clicking "Compute" at the bottom of the application.</li>
+<li>Convert to a log-log plot by clicking both the "X" and "Y" check-boxes next to "Log scale" at the bottom of the application.</li>
+<li>Change the color scheme by clicking "Plot Prefs" at the bottom of the application and in the popup window set the following for each Dataset:
+  <ul>
+  <li>DATASET #1 Curves: Color as Green and Size as 2</li>
+  <li>DATASET #1 Fractiles: Color as Blue and Size as 2</li>
+  <li>DATASET #1 Mean: Color as Red and Size as 2</li>
+  </ul>
 Note that there is an active bug that may result in unlabelled datasets for fractiles and curves. If this occurs for you, try swapping color assignments to replicate the plot below.
 
 **TODO: Add GitHub bug here**
+</li>
 
-11. Click "Done". Change the axis limits by clicking "Set Axis" at the bottom of the application; then choose "Custom Scale" from the top of the popup window and set "Min X" = 1.0E-2, "Max X" = 1.0, and "Min Y" = 0.1. Click "OK" to apply the changes and close the window.
-
+<li>Click "Done". Change the axis limits by clicking "Set Axis" at the bottom of the application; then choose "Custom Scale" from the top of the popup window and set "Min X" = 1.0E-2, "Max X" = 1.0, and "Min Y" = 0.1. Click "OK" to apply the changes and close the window.</li>
+</ol>
 The window you now see represents the screenshot shown in Figure 1.
 
 | ![Figure 1](resources/Figure_1.png) | 
@@ -46,30 +50,34 @@ The window you now see represents the screenshot shown in Figure 1.
 | *Figure 1: Plots with all scaling relationships for the UCERF3 Epistemic List ERF* |
 
 ### National Seismic Hazard Model 2023 - Western US Branch Averaged ERF
-(assumes completion of steps 1-11 above)
+(assumes completion of steps 1-10 above)
 
-12. Put the present plot aside by clicking "Peel Off" at the bottom of the application (or click "Clear Plot").
-13. In the main application, make it so we'll only plot the mean curves by doing the following: in the "Control Panels" list at the bottom of the application, choose "Epistemic List Control" (you might need to scroll down to see it). Deselect "Plot all curves", and choose "No Fractiles". Only the "Plot Average" option should remain selected.
-14. Return to the "IMR, IMT & Site" tab. Set IMT to "PGA" in the "Set IMT" window and set the IMR to "USGS NSHM23 Active Crustal" under "Set IMR".
-15. Go to the "ERF & Time Span" tab and set the ERF to "NSHM23-WUS (crustal only, excl. Cascadia) Branch Avg ERF".
-16. Compute the average by again clicking "Compute" at the bottom of the application.
-17. Now redo this calculation using a different IMR (attenuation relationship) by doing the following: click the "IMR, IMT & Site" tab at the top of the application (if you haven't already done this), under the "Set IMR" window choose "USGS PRVI25 Active Crustal" from the list at the top, set the IMT to "PGA" in the "Set IMT" window below, and click "Compute" at the bottom.
-18. Repeat step (15) for the "USGS Combined (2004)" and "Sadigh et al (1997)" attenuation relationships in that order (and be sure to set the IMT to PGA each time).
-19. After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 2. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application.
+<ol start="11">
+<li>Put the present plot aside by clicking "Peel Off" at the bottom of the application (or click "Clear Plot")</li>
+<li>In the main application, make it so we'll only plot the mean curves by doing the following: in the "Control Panels" list at the bottom of the application, choose "Epistemic List Control" (you might need to scroll down to see it). Deselect "Plot all curves", and choose "No Fractiles". Only the "Plot Average" option should remain selected</li>
+<li>Return to the "IMR, IMT & Site" tab. Set IMT to "PGA" in the "Set IMT" window and set the IMR to "USGS NSHM23 Active Crustal" under "Set IMR"</li>
+<li>Go to the "ERF & Time Span" tab and set the ERF to "NSHM23-WUS (crustal only, excl. Cascadia) Branch Avg ERF"</li>
+<li>Compute the average by again clicking "Compute" at the bottom of the application</li>
+<li>Now redo this calculation using a different IMR (attenuation relationship) by doing the following: click the "IMR, IMT & Site" tab at the top of the application (if you haven't already done this), under the "Set IMR" window choose "USGS PRVI25 Active Crustal" from the list at the top, set the IMT to "PGA" in the "Set IMT" window below, and click "Compute" at the bottom</li>
+<li>Repeat step (15) for the "USGS Combined (2004)" and "Sadigh et al (1997)" attenuation relationships in that order (and be sure to set the IMT to PGA each time)</li>
+<li>After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 2. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application</li>
+</ol>
 
 | ![Figure 2](resources/Figure_2.png) | 
 |:--:| 
 | *Figure 2: NSHM23-WUS ERF plotted with different IMRs* |
 
 ### Varied Time Spans
-(assumes completion of steps 1-19 above)
+(assumes completion of steps 1-18 above)
 
-20. Click either "Peel Off" or "Clear Plot" at the bottom of the application.
-21. In the main application, re-select the "USGS NSHM23 Active Crustal" IMR (attenuation relationship), set the IMT to PGA, and click "Compute" at the bottom of the application. This re-plots the mean curve shown in Figure 2.
-22. Click the "ERF & Time Span" tab at the top of the application, and on the right side change the time-span "Duration" from 30 to 20 years. Click "Compute" at the bottom of the application.
-23. Repeat step (22) for durations of 10, 5, and 1 (in that order).
-24. Set the axis range such that "Min X" = 1.0E-3, "Max X" = 5.0, and "Min Y" = 0.01. Click "OK" to apply the changes and close the window.
-25. After increasing the size of the lines to 2.0, except the black line to set to 4.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 3.
+<ol start="19">
+<li>Click either "Peel Off" or "Clear Plot" at the bottom of the application</li>
+<li>In the main application, re-select the "USGS NSHM23 Active Crustal" IMR (attenuation relationship), set the IMT to PGA, and click "Compute" at the bottom of the application. This re-plots the mean curve shown in Figure 2</li>
+<li>Click the "ERF & Time Span" tab at the top of the application, and on the right side change the time-span "Duration" from 30 to 20 years. Click "Compute" at the bottom of the application</li>
+<li>Repeat step (22) for durations of 10, 5, and 1 (in that order)</li>
+<li>Set the axis range such that "Min X" = 1.0E-3, "Max X" = 5.0, and "Min Y" = 0.01. Click "OK" to apply the changes and close the window</li>
+<li>After increasing the size of the lines to 2.0, except the black line to set to 4.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 3</li>
+</ol>
 
 | ![Figure 3](resources/Figure_3.png) | 
 |:--:| 
