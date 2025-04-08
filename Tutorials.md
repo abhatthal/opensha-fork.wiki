@@ -132,7 +132,7 @@ And also explains some additional features of the application. Start by download
 
 The referenced figure is shown below, locally denoted as "Figure 4" as not to conflict with the other figure previously refered to as figure 1.
 
-| ![field-et-al-2005-los-estimates-Figure_1](resources/field-et-al-2005-los-estimates-Figure_1.png) | 
+| ![field-et-al-2005-los-estimates-Figure_1](resources/field-et-al-2005-loss-estimates-Figure_1.png) | 
 |:--:| 
 | *The first figure from Field et al 2005: Loss Estimates for a Puente Hills Blind-Thrust Earthquake in Los Angeles, California* |
 
