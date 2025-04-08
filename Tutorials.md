@@ -61,14 +61,19 @@ The window you now see represents the screenshot shown in Figure 1.
 |:--:| 
 | *Figure 2: NSHM23-WUS ERF plotted with different IMRs* |
 
-### Figure 4
+### Varied Time Spans
 (assumes completion of steps 1-19 above)
 
-18. Click either "Peel Off" or "Clear Plot" at the bottom of the application.
-19. In the main application, re-select the Campbell & Bozorgnia (2003) IMR (attenuation relationship), set the IMT to PGA, and click "Compute" at the bottom of the application. This re-plots the mean curve shown in Figure 2.
-20. Click the "ERF & Time Span" tab at the top of the application, and on the right side change the time-span "Duration" from 30 to 20 years. Click "Compute" at the bottom of the application.
-21. Repeat step (20) for durations of 10, 5, and 1 (in that order).
-22. After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 4.
+20. Click either "Peel Off" or "Clear Plot" at the bottom of the application.
+21. In the main application, re-select the "USGS NSHM23 Active Crustal" IMR (attenuation relationship), set the IMT to PGA, and click "Compute" at the bottom of the application. This re-plots the mean curve shown in Figure 2.
+22. Click the "ERF & Time Span" tab at the top of the application, and on the right side change the time-span "Duration" from 30 to 20 years. Click "Compute" at the bottom of the application.
+23. Repeat step (20) for durations of 10, 5, and 1 (in that order).
+24. Set the axis range such that "Min X" = 1.0E-3, "Max X" = 5.0, and "Min Y" = 0.01. Click "OK" to apply the changes and close the window.
+25. After increasing the size of the lines to 2.0, except the black line to set to 4.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 3.
+
+| ![Figure 3](resources/Figure_3.png) | 
+|:--:| 
+| *Figure 3: NSHM23-WUS ERF plotted over different time spans* |
 
 ### Figure 5
 (assumes completion of steps 1-22 above)
