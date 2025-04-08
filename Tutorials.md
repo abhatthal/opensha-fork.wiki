@@ -86,22 +86,25 @@ The window you now see represents the screenshot shown in Figure 1.
 
 ## Attenuation Relationship Plotter
 
-This short guide explains the basic steps required to plot and compare the Attenuation Ralationships implemented in OpenSHA.
+This short guide explains the basic steps required to plot and compare the Attenuation Relationships implemented in OpenSHA.
 
 ### Creating a Plot
 
-1. Select an Attenuation Relationship from the "Choose Model" combo box (located directly above the plot window).
-2. Choose an IMT from the combo box at the upper right (the options will depend on what's supported by your chosen Attenuation Relationship)
-3. Below that, choose from among the following to plot on the Y-axis:
-
-* Median
-* Standard Deviation
-* Exceedance Prob (for specified IML)
-* IML at Exceedance Prob
-
-4. Next, choose what you want to plot on the X-axis. The options are generally any parameter applicable to your chosen attenuation relationship that represents a numerical value (the options also depend on what you've chosen for the Y-axis).
-5. Finally, set all the other parameters that your chosen attenuation relationship depends upon (the list, which is on the lower right, depends on what you've chosen for the Y-axis). HINT: mousing over the parameter name should give you more info about that Parameter, and mousing over where you enter numerical values will show any limits on the allowed values for the parameter
-6. Click the "Add Curve" button to calculate and show the plot.
+<ol>
+<li>Select an Attenuation Relationship from the "Choose Model" combo box (located directly above the plot window).</li>
+<li>Choose an IMT from the combo box at the upper right (the options will depend on what's supported by your chosen Attenuation Relationship)</li>
+<li>Below that, choose from among the following to plot on the Y-axis:
+  <ul>
+  <li>Median</li>
+  <li>Standard Deviation</li>
+  <li>Exceedance Prob (for specified IML)</li>
+  <li>IML at Exceedance Prob</li>
+  </ul>
+</li>
+<li>Next, choose what you want to plot on the X-axis. The options are generally any parameter applicable to your chosen attenuation relationship that represents a numerical value (the options also depend on what you've chosen for the Y-axis).</li>
+<li>Finally, set all the other parameters that your chosen attenuation relationship depends upon (the list, which is on the lower right, depends on what you've chosen for the Y-axis). HINT: mousing over the parameter name should give you more info about that Parameter, and mousing over where you enter numerical values will show any limits on the allowed values for the parameter</li>
+<li>Click the "Add Curve" button to calculate and show the plot.</li>
+</ol>
 
 You can add multiple curves, but the plot will automatically clear if you change what's plotted on either axis (e.g., you can't have both magnitude and distance on the X-axis; however, you can plot different Distance Parameters simultaneously on the X-axis).
 
