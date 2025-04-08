@@ -83,14 +83,6 @@ The window you now see represents the screenshot shown in Figure 1.
 |:--:| 
 | *Figure 3: NSHM23-WUS ERF plotted over different time spans* |
 
-### Figure 5
-(assumes completion of steps 1-22 above)
-
-23. Click either "Peel Off" or "Clear Plot" at the bottom of the application.
-24. In the main application, re-select the duration of 30 years and click "Compute" (to re-plot the mean curve shown in Figure 2).
-25. For each of the 7 ERF adjustable parameters labeled "[fault name] Prob. Model Wts", click the button and set all values in the popup window to zero, except set that for the "Poisson" model to 1.0. After dong this for the 7 parameters (one for each fault), click "Compute" at the bottom of the application.
-26. Repeat step (25), but rather than giving the "Poisson" model a weight of 1.0, give the "BPT", model a weight of 1.0 in each of the 7 parameters.
-27. After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 5.
 
 ## Attenuation Relationship Plotter
 
