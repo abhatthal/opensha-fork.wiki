@@ -130,7 +130,7 @@ Field, E. H, H. A. Seligson, N. Gupta, V. Gupta, T. H. Jordan, and K. Campbell (
 
 And also explains some additional features of the application. Start by downloading and launching the [Scenario ShakeMap application](Applications) and follow the instructions below to reproduce various figures.
 
-The referenced figure is shown below, locally denoted as "Figure 4" as not to conflict with the other figure previously refered to as figure 1.
+The referenced figure is shown below. This figure from "Loss Estimates for a Puente Hills" should not be confused with "Figure 1" from the Hazard Curve Application tutorial.
 
 | ![field-et-al-2005-los-estimates-Figure_1](resources/field-et-al-2005-loss-estimates-Figure_1.png) | 
 |:--:| 
