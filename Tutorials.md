@@ -203,7 +203,7 @@ These settings will give us a map of the median intensity-measure level (IML).
     2. "Color Scale Limits" = "Manually"
     3. "Color-Scale Min" = 0.0
     4. "Color-Scale Max" = 1.0
-    5. "Topo Resolution (arc-sec)" = "18 sec California"
+    5. "Topo Resolution (arc-sec)" = "18 sec US"
     6. "Highways in plot" = "None"
     7. "Coast" = "Draw & Fill"
     8. "Image Width (inches)" = 6.5
