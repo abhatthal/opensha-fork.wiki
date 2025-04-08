@@ -149,6 +149,7 @@ The referenced figure is shown below, locally denoted as "Figure 4" as not to co
   <li>"Set Site Params" = "Use site data providers"</li>
   <li>"Default AS Site Type" = "Deep-Soil"</li>
   </ul>
+</li>
 <li>Under the "Earthquake Rupture" tab set the following:
   <ul>
   <li>"Select Method of Getting Eqk Rupture" = "Custom Eqk Rupture"</li>
@@ -215,9 +216,7 @@ and click "Update Latitudes" when done.
   </ul>
 </li>
 <li>Now click "Make Map" at the bottom of the application and you should see Figure 1A in a few seconds.</li>
-
 </ol>
-
 
 ### Figure 1B
 (assumes completion of all prior steps)
@@ -239,16 +238,19 @@ and click "Update Latitudes" when done.
 ### Figure 1D
 (assumes completion of all prior steps)
 
+<ol start="22">
 <li> Click the "Earthquake Rupture" tab, change the Magnitude to 7.5.</li>
 <li> Click "Make Map" at the bottom, and you should see Figure 1D.</li>
+</ol>
 
 ### Figure 1E
 (assumes completion of all prior steps)
 
+<ol start="24">
 <li> Click the "Intensity-Measure Relationship" tab and change the IMT parameter to "SA" and the "SA Period" parameter to 1.0. Also change the IMR parameter to "Abrahamson & Silva (1997)".</li>
 <li> Now click the "Map Attributes" tab and change the "Color-Scale Max" parameter to 2.11.</li>
 <li> Click "Make Map" and you should see Figure 1E.</li>
-
+</ol>
 NOTE - the PGV calculations in the paper assume that PGV is proportional to 1-sec SA according to the Newmark Hall (1982) relationship:
 
 1-sec SA = 1.056 PGV (SI units)
@@ -258,9 +260,11 @@ Therefore, the SA plot just made is identical to the PGV plot in the paper.
 ### Figure 1F
 (assumes completion of all prior steps)
 
+<ol start="27">
 <li> Click the "Intensity-Measure Relationship" tab and change the IMR parameter to "Field (2000)".</li>
 <li> Click "Make Map" to produces the final image in the plot (Figure 1F).</li>
 </ol>
+
 ### Why do the Images Look Different?
 * The slight color differences are due to resolution & image-format differences between the figure for the paper and the images generated here.
 * The labeling and scale-format differences are due to post processing (touching up) done with Adobe Illustrator to make the figure for publication.
