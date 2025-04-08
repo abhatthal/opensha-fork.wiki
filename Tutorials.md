@@ -130,6 +130,12 @@ Field, E. H, H. A. Seligson, N. Gupta, V. Gupta, T. H. Jordan, and K. Campbell (
 
 And also explains some additional features of the application. Start by downloading and launching the [Scenario ShakeMap application](Applications) and follow the instructions below to reproduce various figures.
 
+The referenced figure is shown below, locally denoted as "Figure 4" as not to conflict with the other figure previously refered to as figure 1.
+
+| ![field-et-al-2005-los-estimates-Figure_1](resources/field-et-al-2005-los-estimates-Figure_1.png) | 
+|:--:| 
+| *The first figure from Field et al 2005: Loss Estimates for a Puente Hills Blind-Thrust Earthquake in Los Angeles, California* |
+
 ### Figure 1A
 
 1. Under the "Intensity-Measure Relationship" tab, choose "PGA" from the "IMT" menu, and then choose "Abrahamson & Silva (1997)" from the "IMR" menu.
