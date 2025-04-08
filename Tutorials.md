@@ -137,100 +137,117 @@ The referenced figure is shown below, locally denoted as "Figure 4" as not to co
 | *The first figure from Field et al 2005: Loss Estimates for a Puente Hills Blind-Thrust Earthquake in Los Angeles, California* |
 
 ### Figure 1A
-
-1. Under the "Intensity-Measure Relationship" tab, choose "PGA" from the "IMT" menu, and then choose "Abrahamson & Silva (1997)" from the "IMR" menu.
-2. Under the "Region and Site Params" tab, set the following as:
-    1. "Min Longitude" = -119
-    2. "Max Longitude" = -117
-    3. "Min Latitude" = 33.5
-    4. "Max Latitude" = 34.5
-    5. "Grid Spacing" = 0.016667
-    6. "Set Site Params" = "Use site data providers"
-    7. "Default AS Site Type" = "Deep-Soil"
-3. Under the "Earthquake Rupture" tab set the following:
-    1. "Select Method of Getting Eqk Rupture" = "Custom Eqk Rupture"
-    2. "Rupture Type" = "Finite source rupture"
-    3. "Magnitude" = 7.2
-    4. "Rake (degrees)" = 90
-Now click "Set Fault Surface" & set the following
-    1. "Grid Spacing (km)" = 1.0
-    2. "Num. of Fault Trace Points" = 4
-Click "Fault Latitudes" and enter the following:
-    1. Lat-1 (Degrees) = 33.9451
-    2. Lat-2 (Degrees) = 33.9423
-    3. Lat-3 (Degrees) = 33.9746
-    4. Lat-4 (Degrees) = 34.0768
+<ol>
+<li>Under the "Intensity-Measure Relationship" tab, choose "PGA" from the "IMT" menu, and then choose "Abrahamson & Silva (1997)" from the "IMR" menu.</li>
+<li>Under the "Region and Site Params" tab, set the following as:
+  <ul>
+  <li>"Min Longitude" = -119</li>
+  <li>"Max Longitude" = -117</li>
+  <li>"Min Latitude" = 33.5</li>
+  <li>"Max Latitude" = 34.5</li>
+  <li>"Grid Spacing" = 0.016667</li>
+  <li>"Set Site Params" = "Use site data providers"</li>
+  <li>"Default AS Site Type" = "Deep-Soil"</li>
+  </ul>
+<li>Under the "Earthquake Rupture" tab set the following:
+  <ul>
+  <li>"Select Method of Getting Eqk Rupture" = "Custom Eqk Rupture"</li>
+  <li>"Rupture Type" = "Finite source rupture"</li>
+  <li>"Magnitude" = 7.2</li>
+  <li>"Rake (degrees)" = 90</li>
+  </ul>
+</li>
+<li>Now click "Set Fault Surface" & set the following:
+  <ul>
+  <li>"Grid Spacing (km)" = 1.0</li>
+  <li>"Num. of Fault Trace Points" = 4</li>
+  </ul>
+</li>
+<li>Click "Fault Latitudes" and enter the following:
+  <ul>
+  <li>Lat-1 (Degrees) = 33.9451</li>
+  <li>Lat-2 (Degrees) = 33.9423</li>
+  <li>Lat-3 (Degrees) = 33.9746</li>
+  <li>Lat-4 (Degrees) = 34.0768</li>
+  </ul>
 and click "Update Latitudes" when done.
+</li>
+<li>Likewise for "Fault Longitudes":
+  <ul>
+  <li>Lon-1 (Degrees) = -117.8679</li>
+  <li>Lon-2 (Degrees) = -118.0315</li>
+  <li>Lon-3 (Degrees) = -118.1253</li>
+  <li>Lon-4 (Degrees) = -118.3194</li>
+  </ul>
+</li>
+<li>"Num. of Dips" = 1</li>
+<li>Click "Dips" and set it as 27 degrees</li>
+<li>Click "Depths" and set:
+  <ul>
+  <li>"Depth-1 (km)" = 5.0</li>
+  <li>"Depth-2 (km)" = 17.0</li>
+  </ul>
+</li>
+<li>"Finite Fault Type" = "Stirling"</li>
+<li>"Ave Dip Direction (degrees) " = leave this blank (so direction is perpendicular to ave strike)</li>
+<li>Now click "Make Simple Fault" at the bottom</li>
+<li>Finally, leave "Set Hypocenter Location" un-selected</li>
+<li>Click the "Exceedance Level/Probability" tab and set:
+  <ul>
+  <li>"Map Type" = IML@Prob</li>
+  <li>"Probability" = 0.5</li>
+  </ul>
+  These settings will give us a map of the median intensity-measure level (IML).
+</li>
+<li>Click the "Map Attributes" tab and set the following:
+  <ul>
+  <li>"Color Scheme" = "MaxSpectrum.cpt"</li>
+  <li>"Color Scale Limits" = "Manually"</li>
+  <li>"Color-Scale Min" = 0.0</li>
+  <li>"Color-Scale Max" = 1.0</li>
+  <li>"Topo Resolution (arc-sec)" = "18 sec US"</li>
+  <li>"Highways in plot" = "None"</li>
+  <li>"Coast" = "Draw & Fill"</li>
+  <li>"Image Width (inches)" = 6.5</li>
+  <li>"Plot Log" should NOT be selected</li>
+  <li>"Generate Hazus Shape Files" should not be selected</li>
+  <li>"Rupture-Surface Plotting" = "Draw Perimeter"</li>
+  </ul>
+</li>
+<li>Now click "Make Map" at the bottom of the application and you should see Figure 1A in a few seconds.</li>
 
-Likewise for "Fault Longitudes":
-    1. Lon-1 (Degrees) = -117.8679
-    2. Lon-2 (Degrees) = -118.0315
-    3. Lon-3 (Degrees) = -118.1253
-    4. Lon-4 (Degrees) = -118.3194
-"Num. of Dips" = 1
+</ol>
 
-Click "Dips" and set it as 27 degrees
-
-Click "Depths" and set:
-
-    1. "Depth-1 (km)" = 5.0
-    2. "Depth-2 (km)" = 17.0
-
-"Finite Fault Type" = "Stirling"
-
-"Ave Dip Direction (degrees) " = leave this blank (so direction is perpendicular to ave strike)
-
-Now click "Make Simple Fault" at the bottom
-
-Finally, leave "Set Hypocenter Location" un-selected
-
-4. Click the "Exceedance Level/Probability" tab and set:
-
-    1. "Map Type" = IML@Prob
-    2. "Probability" = 0.5
-
-These settings will give us a map of the median intensity-measure level (IML).
-
-5. Click the "Map Attributes" tab and set the following:
-    1. "Color Scheme" = "MaxSpectrum.cpt"
-    2. "Color Scale Limits" = "Manually"
-    3. "Color-Scale Min" = 0.0
-    4. "Color-Scale Max" = 1.0
-    5. "Topo Resolution (arc-sec)" = "18 sec US"
-    6. "Highways in plot" = "None"
-    7. "Coast" = "Draw & Fill"
-    8. "Image Width (inches)" = 6.5
-    9. "Plot Log" should NOT be selected
-    10. "Generate Hazus Shape Files" should not be selected
-    11. "Rupture-Surface Plotting" = "Draw Perimeter"
-
-6. Now click "Make Map" at the bottom of the application and you should see Figure 1A in a few seconds.
 
 ### Figure 1B
 (assumes completion of all prior steps)
 
-7. Click the "Earthquake Rupture" tab, change the Magnitude to 7.5.
-8. Click "Make Map" at the bottom, and in a few seconds you should see Figure 1B.
+<ol start="17">
+<li>Click the "Earthquake Rupture" tab, change the Magnitude to 7.5.</li>
+<li>Click "Make Map" at the bottom, and in a few seconds you should see Figure 1B.</li>
+</ol>
 
 ### Figure 1C
 (assumes completion of all prior steps)
 
-9. Change the Magnitude back to 7.2.
-10. Click the "Intensity-Measure Relationship" tab and change the IMR parameter to "Boore, Joyner,& Fumal (1997)".
-11. Clicking "Make Map" at the bottom you should see Figure 1C.
+<ol start="19">
+<li>Change the Magnitude back to 7.2.</li>
+<li> Click the "Intensity-Measure Relationship" tab and change the IMR parameter to "Boore, Joyner,& Fumal (1997)".</li>
+<li> Clicking "Make Map" at the bottom you should see Figure 1C.</li>
+</ol>
 
 ### Figure 1D
 (assumes completion of all prior steps)
 
-12. Click the "Earthquake Rupture" tab, change the Magnitude to 7.5.
-13. Click "Make Map" at the bottom, and you should see Figure 1D.
+<li> Click the "Earthquake Rupture" tab, change the Magnitude to 7.5.</li>
+<li> Click "Make Map" at the bottom, and you should see Figure 1D.</li>
 
 ### Figure 1E
 (assumes completion of all prior steps)
 
-14. Click the "Intensity-Measure Relationship" tab and change the IMT parameter to "SA" and the "SA Period" parameter to 1.0. Also change the IMR parameter to "Abrahamson & Silva (1997)".
-15. Now click the "Map Attributes" tab and change the "Color-Scale Max" parameter to 2.11.
-16. Click "Make Map" and you should see Figure 1E.
+<li> Click the "Intensity-Measure Relationship" tab and change the IMT parameter to "SA" and the "SA Period" parameter to 1.0. Also change the IMR parameter to "Abrahamson & Silva (1997)".</li>
+<li> Now click the "Map Attributes" tab and change the "Color-Scale Max" parameter to 2.11.</li>
+<li> Click "Make Map" and you should see Figure 1E.</li>
 
 NOTE - the PGV calculations in the paper assume that PGV is proportional to 1-sec SA according to the Newmark Hall (1982) relationship:
 
@@ -241,9 +258,9 @@ Therefore, the SA plot just made is identical to the PGV plot in the paper.
 ### Figure 1F
 (assumes completion of all prior steps)
 
-17. Click the "Intensity-Measure Relationship" tab and change the IMR parameter to "Field (2000)".
-18. Click "Make Map" to produces the final image in the plot (Figure 1F).
-
+<li> Click the "Intensity-Measure Relationship" tab and change the IMR parameter to "Field (2000)".</li>
+<li> Click "Make Map" to produces the final image in the plot (Figure 1F).</li>
+</ol>
 ### Why do the Images Look Different?
 * The slight color differences are due to resolution & image-format differences between the figure for the paper and the images generated here.
 * The labeling and scale-format differences are due to post processing (touching up) done with Adobe Illustrator to make the figure for publication.
