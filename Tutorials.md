@@ -36,9 +36,8 @@ All other parameters should be left at their default.
   <li>DATASET #1 Fractiles: Color as Blue and Size as 2</li>
   <li>DATASET #1 Mean: Color as Red and Size as 2</li>
   </ul>
-Note that there is an active bug that may result in unlabelled datasets for fractiles and curves. If this occurs for you, try swapping color assignments to replicate the plot below.
+Note that there is an active bug (<a href="https://github.com/opensha/opensha/issues/159">#159</a>) that may result in unlabelled datasets for fractiles and curves. If this occurs for you, try swapping color assignments to replicate the plot below.
 
-**TODO: Add GitHub bug here**
 </li>
 
 <li>Click "Done". Change the axis limits by clicking "Set Axis" at the bottom of the application; then choose "Custom Scale" from the top of the popup window and set "Min X" = 1.0E-2, "Max X" = 1.0, and "Min Y" = 0.1. Click "OK" to apply the changes and close the window.</li>
