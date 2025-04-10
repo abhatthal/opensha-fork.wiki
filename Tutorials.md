@@ -57,9 +57,9 @@ The window you now see represents the screenshot shown in Figure 1.
 <li>Return to the "IMR, IMT & Site" tab. Set IMT to "PGA" in the "Set IMT" window and set the IMR to "USGS NSHM23 Active Crustal" under "Set IMR"</li>
 <li>Go to the "ERF & Time Span" tab and set the ERF to "NSHM23-WUS (crustal only, excl. Cascadia) Branch Avg ERF"</li>
 <li>Compute the average by again clicking "Compute" at the bottom of the application</li>
-<li>Now redo this calculation using a different IMR (attenuation relationship) by doing the following: click the "IMR, IMT & Site" tab at the top of the application (if you haven't already done this), under the "Set IMR" window choose "USGS PRVI25 Active Crustal" from the list at the top, set the IMT to "PGA" in the "Set IMT" window below, and click "Compute" at the bottom</li>
-<li>Repeat step (15) for the "USGS Combined (2004)" and "Sadigh et al (1997)" attenuation relationships in that order (and be sure to set the IMT to PGA each time)</li>
-<li>After increasing the size of the lines to 2.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 2. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application</li>
+<li>Now redo this calculation using a different IMR (attenuation relationship) by doing the following: click the "IMR, IMT & Site" tab at the top of the application (if you haven't already done this), under the "Set IMR" window choose "Abrahamson, Silve & Kamai (2014)" from the list at the top, set the IMT to "PGA" in the "Set IMT" window below, and click "Compute" at the bottom</li>
+<li>Repeat step (16) for the "Boore, Stewart, Sheehan & Atkinson (2014)", "Campbell & Bozorgnia (2014)" and "Chiou & Youngs (2014)" attenuation relationships in that order (and be sure to set the IMT to PGA each time)</li>
+<li>Increase the size of the lines to 2.0 (by clicking "Plot Prefs"). Change the axis range (by clicking "Set Axis") such that "Min X" = 0.01, "Max X" = 0.2, and "Min Y" = 0.5. You have now reproduced Figure 2. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application</li>
 </ol>
 
 | ![Figure 2](resources/Figure_2.png) | 
