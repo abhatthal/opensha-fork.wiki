@@ -75,7 +75,7 @@ The window you now see represents the screenshot shown in Figure 1.
 <li>Click the "ERF & Time Span" tab at the top of the application, and on the right side change the time-span "Duration" from 30 to 20 years. Click "Compute" at the bottom of the application</li>
 <li>Repeat step (22) for durations of 10, 5, and 1 (in that order)</li>
 <li>Set the axis range such that "Min X" = 1.0E-3, "Max X" = 5.0, and "Min Y" = 0.01. Click "OK" to apply the changes and close the window</li>
-<li>After increasing the size of the lines to 2.0, except the black line to set to 4.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis"), you have now reproduced Figure 3</li>
+<li>After increasing the size of the lines to 2.0, except the black line to set to 4.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis") like in step (10), you have now reproduced Figure 3</li>
 </ol>
 
 | ![Figure 3](resources/Figure_3.png) | 
