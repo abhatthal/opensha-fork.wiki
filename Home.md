@@ -30,6 +30,13 @@ Please let us know if you encounter any problems with this website, have suggest
 
 If you are having technical issues with software or have questions specifically relating to the OpenSHA codebase, please see the [developer resources page](Developers). If you encounter an issue with our applications, submit a [ticket here](https://github.com/opensha/opensha/issues).
 
+## Mail List
+[✉ Subscribe to the SCEC OpenSHA Mail List](mailto:listserv@maillist.usc.edu?body=subscribe%20SCEC-OPENSHA-L%20First%20Last)
+
+_**Note:** When subscribing with the link above, replace `First Last` in the email body with your actual first and last name before sending._
+
+Subscribe to the SCEC OpenSHA Mail List to receive announcements about the latest OpenSHA software updates, webinars and tutorials, or any other OpenSHA news.
+
 ## Accessibility
 
 If you have trouble viewing content on this website, you may try viewing the content on the [Opensha Wiki](https://github.com/opensha/opensha/wiki) instead. This website is a mirror of that wiki page, which may be more accessible. Please [contact us](#contact-us) if we can assist in any way.
